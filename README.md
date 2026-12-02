@@ -1,6 +1,6 @@
 # Loaded Dice: Solving the Non-Selection Problem for Scalable Probabilistic RowHammer Defense
 
-**To appear in the 53rd International Symposium on Computer Architecture (ISCA), 2026.**
+**Presented at the 53rd International Symposium on Computer Architecture (ISCA), 2026.**
 
 [Jeonghyun Woo](https://jeonghyunwoo0306.github.io/)<sup>1*</sup>,
 [Junsu Kim](https://junsu-kim0807.github.io/)<sup>1*</sup>,
